@@ -1,0 +1,26 @@
+td{width: 5%;height: 8vh;}
+table {width: 100%; height: 100vh}
+
+.atomico{ border: solid; text-align: center;}
+
+div{ text-align: left;}
+
+.nmetais{background-color:#6dc552;}
+
+.gases-nobres{background-color: #44a0da;}
+
+.metais-alcalinos{background-color: #F2BF5E;}
+
+.metais-alcalinos-terrosos{background-color: #F2DA5E;}
+
+.semi-metais{background-color: #65BFAF;}
+
+.halogênios{background-color: #5a848d;}
+
+.outros-metais{background-color: #79bdd4;}
+
+.metais-de-transição{background-color: #9e6767;}
+
+.lantanídeos{background-color: #d3357f;}
+
+.actinídios{background-color: #ad3a98;}
